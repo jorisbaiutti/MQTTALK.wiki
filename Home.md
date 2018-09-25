@@ -1,3 +1,3 @@
 ## Welcome to the MQTTALK wiki!
-![Logo](assets/MQTTALK.png)
+![Logo](assets/MQTTALKBlue.png)
 you will find any documentation and Notes in this wiki
