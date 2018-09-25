@@ -1,2 +1,3 @@
-# Welcome to the MQTTALK wiki!
-you will find here any documentation or Notes
+## Welcome to the MQTTALK wiki!
+![Logo](assets/MQTTALK.png)
+you will find any documentation and Notes in this wiki
