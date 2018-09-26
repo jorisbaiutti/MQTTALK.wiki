@@ -1,4 +1,3 @@
-## Project Goals
 Define a new approach for a messenger. This means new technologies, never seen features and explore new possibilites with a chat.
 The messenger should not rely on a cloud service or have service dependencies outside of its environment (Stand alone). That does not mean it has no requirements like Browser or hardware.
 
