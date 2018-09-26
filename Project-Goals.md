@@ -10,7 +10,6 @@ The messenger should not rely on a cloud service or have service dependencies ou
 * Notifications
 
 ### Must haves from Product Owner
-* WebRtc
 * MQTT
 * Realtime communication and Data transfer (WebRTC)
 
