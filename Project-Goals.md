@@ -24,3 +24,4 @@ The messenger should not rely on a cloud service or have service dependencies ou
 * Send money (crypto currency)
 * Screen sharing with handover of control
 * Save transcript somewhere fancy
+* Embedded Devices like video camera connected through webRtc
